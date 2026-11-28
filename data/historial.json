@@ -8126,5 +8126,117 @@
   "quinta": "2",
   "signo": null,
   "clave": "sinuano noche|2026-11-27"
+ },
+ {
+  "sorteo": "Antioqueñita 1",
+  "fecha": "2026-11-28",
+  "numero": "2481",
+  "quinta": "3",
+  "signo": null,
+  "clave": "antioquenita 1|2026-11-28"
+ },
+ {
+  "sorteo": "Antioqueñita 2",
+  "fecha": "2026-11-28",
+  "numero": "6472",
+  "quinta": "0",
+  "signo": null,
+  "clave": "antioquenita 2|2026-11-28"
+ },
+ {
+  "sorteo": "Astro Sol",
+  "fecha": "2026-11-28",
+  "numero": "5654",
+  "quinta": null,
+  "signo": "Libra",
+  "clave": "astro sol|2026-11-28"
+ },
+ {
+  "sorteo": "Cafeterito Tarde",
+  "fecha": "2026-11-28",
+  "numero": "0050",
+  "quinta": "2",
+  "signo": null,
+  "clave": "cafeterito tarde|2026-11-28"
+ },
+ {
+  "sorteo": "Caribeña Día",
+  "fecha": "2026-11-28",
+  "numero": "1643",
+  "quinta": null,
+  "signo": null,
+  "clave": "caribena dia|2026-11-28"
+ },
+ {
+  "sorteo": "Chontico Día",
+  "fecha": "2026-11-28",
+  "numero": "8889",
+  "quinta": "6",
+  "signo": null,
+  "clave": "chontico dia|2026-11-28"
+ },
+ {
+  "sorteo": "Culona Día",
+  "fecha": "2026-11-28",
+  "numero": "9306",
+  "quinta": null,
+  "signo": null,
+  "clave": "culona dia|2026-11-28"
+ },
+ {
+  "sorteo": "Dorado Mañana",
+  "fecha": "2026-11-28",
+  "numero": "7878",
+  "quinta": "9",
+  "signo": null,
+  "clave": "dorado manana|2026-11-28"
+ },
+ {
+  "sorteo": "Dorado Tarde",
+  "fecha": "2026-11-28",
+  "numero": "2208",
+  "quinta": "2",
+  "signo": null,
+  "clave": "dorado tarde|2026-11-28"
+ },
+ {
+  "sorteo": "Fantastica Día",
+  "fecha": "2026-11-28",
+  "numero": "7974",
+  "quinta": "9",
+  "signo": null,
+  "clave": "fantastica dia|2026-11-28"
+ },
+ {
+  "sorteo": "Motilon Tarde",
+  "fecha": "2026-11-28",
+  "numero": "5341",
+  "quinta": "3",
+  "signo": null,
+  "clave": "motilon tarde|2026-11-28"
+ },
+ {
+  "sorteo": "Paisita Día",
+  "fecha": "2026-11-28",
+  "numero": "0554",
+  "quinta": "1",
+  "signo": null,
+  "clave": "paisita dia|2026-11-28"
+ },
+ {
+  "sorteo": "Saman",
+  "fecha": "2026-11-28",
+  "numero": "0912",
+  "quinta": null,
+  "signo": null,
+  "clave": "saman|2026-11-28"
+ },
+ {
+  "sorteo": "Sinuano Día",
+  "fecha": "2026-11-28",
+  "numero": "0786",
+  "quinta": "9",
+  "signo": null,
+  "clave": "sinuano dia|2026-11-28"
  }
 ]
