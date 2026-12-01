@@ -424,6 +424,22 @@
   "clave": "paisita 3|2026-09-26"
  },
  {
+  "sorteo": "Loteria de Cundinamarca",
+  "fecha": "2026-09-28",
+  "numero": "2463",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria de cundinamarca|2026-09-28"
+ },
+ {
+  "sorteo": "Lotería del Tolima",
+  "fecha": "2026-09-28",
+  "numero": "6718",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria del tolima|2026-09-28"
+ },
+ {
   "sorteo": "Lotería de la Cruz Roja",
   "fecha": "2026-09-29",
   "numero": "5698",
@@ -534,6 +550,22 @@
   "quinta": "5",
   "signo": null,
   "clave": "paisita 3|2026-10-03"
+ },
+ {
+  "sorteo": "Loteria de Cundinamarca",
+  "fecha": "2026-10-05",
+  "numero": "9503",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria de cundinamarca|2026-10-05"
+ },
+ {
+  "sorteo": "Lotería del Tolima",
+  "fecha": "2026-10-05",
+  "numero": "6241",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria del tolima|2026-10-05"
  },
  {
   "sorteo": "Lotería de la Cruz Roja",
@@ -648,6 +680,14 @@
   "clave": "paisita 3|2026-10-10"
  },
  {
+  "sorteo": "Loteria de Cundinamarca",
+  "fecha": "2026-10-13",
+  "numero": "5793",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria de cundinamarca|2026-10-13"
+ },
+ {
   "sorteo": "Lotería de la Cruz Roja",
   "fecha": "2026-10-13",
   "numero": "7623",
@@ -662,6 +702,14 @@
   "quinta": null,
   "signo": null,
   "clave": "loteria del huila|2026-10-13"
+ },
+ {
+  "sorteo": "Lotería del Tolima",
+  "fecha": "2026-10-13",
+  "numero": "3256",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria del tolima|2026-10-13"
  },
  {
   "sorteo": "Loteria del Valle",
@@ -774,6 +822,22 @@
   "quinta": "9",
   "signo": null,
   "clave": "dorado tarde|2026-10-19"
+ },
+ {
+  "sorteo": "Loteria de Cundinamarca",
+  "fecha": "2026-10-19",
+  "numero": "0901",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria de cundinamarca|2026-10-19"
+ },
+ {
+  "sorteo": "Lotería del Tolima",
+  "fecha": "2026-10-19",
+  "numero": "2891",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria del tolima|2026-10-19"
  },
  {
   "sorteo": "Astro Sol",
@@ -1214,6 +1278,22 @@
   "quinta": "6",
   "signo": null,
   "clave": "fantastica noche|2026-10-26"
+ },
+ {
+  "sorteo": "Loteria de Cundinamarca",
+  "fecha": "2026-10-26",
+  "numero": "7099",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria de cundinamarca|2026-10-26"
+ },
+ {
+  "sorteo": "Lotería del Tolima",
+  "fecha": "2026-10-26",
+  "numero": "0902",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria del tolima|2026-10-26"
  },
  {
   "sorteo": "Motilon Noche",
@@ -2952,6 +3032,14 @@
   "clave": "fantastica noche|2026-11-03"
  },
  {
+  "sorteo": "Loteria de Cundinamarca",
+  "fecha": "2026-11-03",
+  "numero": "9251",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria de cundinamarca|2026-11-03"
+ },
+ {
   "sorteo": "Lotería de la Cruz Roja",
   "fecha": "2026-11-03",
   "numero": "8607",
@@ -2966,6 +3054,14 @@
   "quinta": null,
   "signo": null,
   "clave": "loteria del huila|2026-11-03"
+ },
+ {
+  "sorteo": "Lotería del Tolima",
+  "fecha": "2026-11-03",
+  "numero": "8708",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria del tolima|2026-11-03"
  },
  {
   "sorteo": "Motilon Noche",
@@ -4318,6 +4414,22 @@
   "quinta": "6",
   "signo": null,
   "clave": "fantastica noche|2026-11-09"
+ },
+ {
+  "sorteo": "Loteria de Cundinamarca",
+  "fecha": "2026-11-09",
+  "numero": "0474",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria de cundinamarca|2026-11-09"
+ },
+ {
+  "sorteo": "Lotería del Tolima",
+  "fecha": "2026-11-09",
+  "numero": "8349",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria del tolima|2026-11-09"
  },
  {
   "sorteo": "Motilon Noche",
@@ -6080,6 +6192,14 @@
   "clave": "fantastica noche|2026-11-17"
  },
  {
+  "sorteo": "Loteria de Cundinamarca",
+  "fecha": "2026-11-17",
+  "numero": "1651",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria de cundinamarca|2026-11-17"
+ },
+ {
   "sorteo": "Lotería de Risaralda",
   "fecha": "2026-11-17",
   "numero": "5950",
@@ -6102,6 +6222,14 @@
   "quinta": null,
   "signo": null,
   "clave": "loteria del huila|2026-11-17"
+ },
+ {
+  "sorteo": "Lotería del Tolima",
+  "fecha": "2026-11-17",
+  "numero": "7565",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria del tolima|2026-11-17"
  },
  {
   "sorteo": "Motilon Noche",
@@ -8942,5 +9070,237 @@
   "quinta": "8",
   "signo": null,
   "clave": "ultimos sorteos de sinuano noche|2026-11-29"
+ },
+ {
+  "sorteo": "Antioqueñita 1",
+  "fecha": "2026-11-30",
+  "numero": "0449",
+  "quinta": "3",
+  "signo": null,
+  "clave": "antioquenita 1|2026-11-30"
+ },
+ {
+  "sorteo": "Antioqueñita 2",
+  "fecha": "2026-11-30",
+  "numero": "5867",
+  "quinta": "4",
+  "signo": null,
+  "clave": "antioquenita 2|2026-11-30"
+ },
+ {
+  "sorteo": "Astro Luna",
+  "fecha": "2026-11-30",
+  "numero": "0845",
+  "quinta": null,
+  "signo": "Leo",
+  "clave": "astro luna|2026-11-30"
+ },
+ {
+  "sorteo": "Astro Sol",
+  "fecha": "2026-11-30",
+  "numero": "9335",
+  "quinta": null,
+  "signo": "Capricornio",
+  "clave": "astro sol|2026-11-30"
+ },
+ {
+  "sorteo": "Cafeterito Noche",
+  "fecha": "2026-11-30",
+  "numero": "0160",
+  "quinta": "2",
+  "signo": null,
+  "clave": "cafeterito noche|2026-11-30"
+ },
+ {
+  "sorteo": "Cafeterito Tarde",
+  "fecha": "2026-11-30",
+  "numero": "1714",
+  "quinta": "2",
+  "signo": null,
+  "clave": "cafeterito tarde|2026-11-30"
+ },
+ {
+  "sorteo": "Caribeña Día",
+  "fecha": "2026-11-30",
+  "numero": "6720",
+  "quinta": "1",
+  "signo": null,
+  "clave": "caribena dia|2026-11-30"
+ },
+ {
+  "sorteo": "Caribeña Noche",
+  "fecha": "2026-11-30",
+  "numero": "1357",
+  "quinta": "9",
+  "signo": null,
+  "clave": "caribena noche|2026-11-30"
+ },
+ {
+  "sorteo": "Chontico Día",
+  "fecha": "2026-11-30",
+  "numero": "8364",
+  "quinta": "5",
+  "signo": null,
+  "clave": "chontico dia|2026-11-30"
+ },
+ {
+  "sorteo": "Chontico Noche",
+  "fecha": "2026-11-30",
+  "numero": "9842",
+  "quinta": "7",
+  "signo": null,
+  "clave": "chontico noche|2026-11-30"
+ },
+ {
+  "sorteo": "Culona Día",
+  "fecha": "2026-11-30",
+  "numero": "2697",
+  "quinta": null,
+  "signo": null,
+  "clave": "culona dia|2026-11-30"
+ },
+ {
+  "sorteo": "Culona Noche",
+  "fecha": "2026-11-30",
+  "numero": "6819",
+  "quinta": null,
+  "signo": null,
+  "clave": "culona noche|2026-11-30"
+ },
+ {
+  "sorteo": "Dorado Mañana",
+  "fecha": "2026-11-30",
+  "numero": "0710",
+  "quinta": "8",
+  "signo": null,
+  "clave": "dorado manana|2026-11-30"
+ },
+ {
+  "sorteo": "Dorado Noche",
+  "fecha": "2026-11-30",
+  "numero": "5842",
+  "quinta": "4",
+  "signo": null,
+  "clave": "dorado noche|2026-11-30"
+ },
+ {
+  "sorteo": "Dorado Tarde",
+  "fecha": "2026-11-30",
+  "numero": "6547",
+  "quinta": "7",
+  "signo": null,
+  "clave": "dorado tarde|2026-11-30"
+ },
+ {
+  "sorteo": "Fantastica Día",
+  "fecha": "2026-11-30",
+  "numero": "2689",
+  "quinta": "9",
+  "signo": null,
+  "clave": "fantastica dia|2026-11-30"
+ },
+ {
+  "sorteo": "Fantastica Noche",
+  "fecha": "2026-11-30",
+  "numero": "6622",
+  "quinta": "1",
+  "signo": null,
+  "clave": "fantastica noche|2026-11-30"
+ },
+ {
+  "sorteo": "Loteria de Cundinamarca",
+  "fecha": "2026-11-30",
+  "numero": "4338",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria de cundinamarca|2026-11-30"
+ },
+ {
+  "sorteo": "Lotería del Tolima",
+  "fecha": "2026-11-30",
+  "numero": "1253",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria del tolima|2026-11-30"
+ },
+ {
+  "sorteo": "Motilon Noche",
+  "fecha": "2026-11-30",
+  "numero": "4444",
+  "quinta": "7",
+  "signo": null,
+  "clave": "motilon noche|2026-11-30"
+ },
+ {
+  "sorteo": "Motilon Tarde",
+  "fecha": "2026-11-30",
+  "numero": "3156",
+  "quinta": "5",
+  "signo": null,
+  "clave": "motilon tarde|2026-11-30"
+ },
+ {
+  "sorteo": "Paisita Día",
+  "fecha": "2026-11-30",
+  "numero": "4288",
+  "quinta": "3",
+  "signo": null,
+  "clave": "paisita dia|2026-11-30"
+ },
+ {
+  "sorteo": "Paisita Noche",
+  "fecha": "2026-11-30",
+  "numero": "2471",
+  "quinta": null,
+  "signo": null,
+  "clave": "paisita noche|2026-11-30"
+ },
+ {
+  "sorteo": "Pick 4 Día",
+  "fecha": "2026-11-30",
+  "numero": "4629",
+  "quinta": null,
+  "signo": null,
+  "clave": "pick 4 dia|2026-11-30"
+ },
+ {
+  "sorteo": "Pick 4 Noche",
+  "fecha": "2026-11-30",
+  "numero": "9187",
+  "quinta": null,
+  "signo": null,
+  "clave": "pick 4 noche|2026-11-30"
+ },
+ {
+  "sorteo": "Pijao de Oro",
+  "fecha": "2026-11-30",
+  "numero": "1528",
+  "quinta": "9",
+  "signo": null,
+  "clave": "pijao de oro|2026-11-30"
+ },
+ {
+  "sorteo": "Saman",
+  "fecha": "2026-11-30",
+  "numero": "7312",
+  "quinta": null,
+  "signo": null,
+  "clave": "saman|2026-11-30"
+ },
+ {
+  "sorteo": "Sinuano Día",
+  "fecha": "2026-11-30",
+  "numero": "1246",
+  "quinta": "6",
+  "signo": null,
+  "clave": "sinuano dia|2026-11-30"
+ },
+ {
+  "sorteo": "Sinuano Noche",
+  "fecha": "2026-11-30",
+  "numero": "3762",
+  "quinta": "3",
+  "signo": null,
+  "clave": "sinuano noche|2026-11-30"
  }
 ]
