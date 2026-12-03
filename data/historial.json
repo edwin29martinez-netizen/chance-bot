@@ -9544,12 +9544,28 @@
   "clave": "antioquenita 1|2026-12-02"
  },
  {
+  "sorteo": "Astro Luna",
+  "fecha": "2026-12-02",
+  "numero": "0053",
+  "quinta": null,
+  "signo": "Tauro",
+  "clave": "astro luna|2026-12-02"
+ },
+ {
   "sorteo": "Cafeterito Tarde",
   "fecha": "2026-12-02",
   "numero": "9422",
   "quinta": "9",
   "signo": null,
   "clave": "cafeterito tarde|2026-12-02"
+ },
+ {
+  "sorteo": "Caribeña Noche",
+  "fecha": "2026-12-02",
+  "numero": "7786",
+  "quinta": "8",
+  "signo": null,
+  "clave": "caribena noche|2026-12-02"
  },
  {
   "sorteo": "Chontico Día",
@@ -9568,6 +9584,14 @@
   "clave": "dorado manana|2026-12-02"
  },
  {
+  "sorteo": "Dorado Noche",
+  "fecha": "2026-12-02",
+  "numero": "6983",
+  "quinta": "6",
+  "signo": null,
+  "clave": "dorado noche|2026-12-02"
+ },
+ {
   "sorteo": "Fantastica Día",
   "fecha": "2026-12-02",
   "numero": "2352",
@@ -9576,12 +9600,44 @@
   "clave": "fantastica dia|2026-12-02"
  },
  {
+  "sorteo": "Loteria del Valle",
+  "fecha": "2026-12-02",
+  "numero": "0058",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria del valle|2026-12-02"
+ },
+ {
+  "sorteo": "Lotería de Manizales",
+  "fecha": "2026-12-02",
+  "numero": "8057",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria de manizales|2026-12-02"
+ },
+ {
+  "sorteo": "Lotería del Meta",
+  "fecha": "2026-12-02",
+  "numero": "6123",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria del meta|2026-12-02"
+ },
+ {
   "sorteo": "Paisita Día",
   "fecha": "2026-12-02",
   "numero": "4487",
   "quinta": "1",
   "signo": null,
   "clave": "paisita dia|2026-12-02"
+ },
+ {
+  "sorteo": "Pick 4 Noche",
+  "fecha": "2026-12-02",
+  "numero": "5741",
+  "quinta": null,
+  "signo": null,
+  "clave": "pick 4 noche|2026-12-02"
  },
  {
   "sorteo": "Pijao de Oro",
@@ -9598,5 +9654,13 @@
   "quinta": null,
   "signo": null,
   "clave": "saman|2026-12-02"
+ },
+ {
+  "sorteo": "Sinuano Noche",
+  "fecha": "2026-12-02",
+  "numero": "8662",
+  "quinta": "5",
+  "signo": null,
+  "clave": "sinuano noche|2026-12-02"
  }
 ]
