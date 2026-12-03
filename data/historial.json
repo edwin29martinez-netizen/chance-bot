@@ -9552,6 +9552,14 @@
   "clave": "astro luna|2026-12-02"
  },
  {
+  "sorteo": "Cafeterito Noche",
+  "fecha": "2026-12-02",
+  "numero": "1496",
+  "quinta": "2",
+  "signo": null,
+  "clave": "cafeterito noche|2026-12-02"
+ },
+ {
   "sorteo": "Cafeterito Tarde",
   "fecha": "2026-12-02",
   "numero": "9422",
@@ -9622,6 +9630,14 @@
   "quinta": null,
   "signo": null,
   "clave": "loteria del meta|2026-12-02"
+ },
+ {
+  "sorteo": "Motilon Noche",
+  "fecha": "2026-12-02",
+  "numero": "7886",
+  "quinta": "1",
+  "signo": null,
+  "clave": "motilon noche|2026-12-02"
  },
  {
   "sorteo": "Paisita Día",
