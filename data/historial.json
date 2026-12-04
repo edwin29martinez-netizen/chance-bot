@@ -10006,5 +10006,125 @@
   "quinta": "8",
   "signo": null,
   "clave": "super chontico noche|2026-12-03"
+ },
+ {
+  "sorteo": "Antioqueñita 1",
+  "fecha": "2026-12-04",
+  "numero": "5419",
+  "quinta": "0",
+  "signo": null,
+  "clave": "antioquenita 1|2026-12-04"
+ },
+ {
+  "sorteo": "Antioqueñita 2",
+  "fecha": "2026-12-04",
+  "numero": "7483",
+  "quinta": "9",
+  "signo": null,
+  "clave": "antioquenita 2|2026-12-04"
+ },
+ {
+  "sorteo": "Astro Sol",
+  "fecha": "2026-12-04",
+  "numero": "1203",
+  "quinta": null,
+  "signo": "Geminis",
+  "clave": "astro sol|2026-12-04"
+ },
+ {
+  "sorteo": "Cafeterito Tarde",
+  "fecha": "2026-12-04",
+  "numero": "0755",
+  "quinta": "1",
+  "signo": null,
+  "clave": "cafeterito tarde|2026-12-04"
+ },
+ {
+  "sorteo": "Caribeña Día",
+  "fecha": "2026-12-04",
+  "numero": "5423",
+  "quinta": "8",
+  "signo": null,
+  "clave": "caribena dia|2026-12-04"
+ },
+ {
+  "sorteo": "Chontico Día",
+  "fecha": "2026-12-04",
+  "numero": "8530",
+  "quinta": "4",
+  "signo": null,
+  "clave": "chontico dia|2026-12-04"
+ },
+ {
+  "sorteo": "Culona Día",
+  "fecha": "2026-12-04",
+  "numero": "4331",
+  "quinta": null,
+  "signo": null,
+  "clave": "culona dia|2026-12-04"
+ },
+ {
+  "sorteo": "Dorado Mañana",
+  "fecha": "2026-12-04",
+  "numero": "2882",
+  "quinta": "2",
+  "signo": null,
+  "clave": "dorado manana|2026-12-04"
+ },
+ {
+  "sorteo": "Dorado Tarde",
+  "fecha": "2026-12-04",
+  "numero": "5304",
+  "quinta": "8",
+  "signo": null,
+  "clave": "dorado tarde|2026-12-04"
+ },
+ {
+  "sorteo": "Fantastica Día",
+  "fecha": "2026-12-04",
+  "numero": "2608",
+  "quinta": "4",
+  "signo": null,
+  "clave": "fantastica dia|2026-12-04"
+ },
+ {
+  "sorteo": "Motilon Tarde",
+  "fecha": "2026-12-04",
+  "numero": "6226",
+  "quinta": "9",
+  "signo": null,
+  "clave": "motilon tarde|2026-12-04"
+ },
+ {
+  "sorteo": "Paisita Día",
+  "fecha": "2026-12-04",
+  "numero": "8180",
+  "quinta": "9",
+  "signo": null,
+  "clave": "paisita dia|2026-12-04"
+ },
+ {
+  "sorteo": "Pijao de Oro",
+  "fecha": "2026-12-04",
+  "numero": "1517",
+  "quinta": "1",
+  "signo": null,
+  "clave": "pijao de oro|2026-12-04"
+ },
+ {
+  "sorteo": "Saman",
+  "fecha": "2026-12-04",
+  "numero": "0390",
+  "quinta": null,
+  "signo": null,
+  "clave": "saman|2026-12-04"
+ },
+ {
+  "sorteo": "Sinuano Día",
+  "fecha": "2026-12-04",
+  "numero": "1734",
+  "quinta": "3",
+  "signo": null,
+  "clave": "sinuano dia|2026-12-04"
  }
 ]
