@@ -10024,6 +10024,14 @@
   "clave": "antioquenita 2|2026-12-04"
  },
  {
+  "sorteo": "Astro Luna",
+  "fecha": "2026-12-04",
+  "numero": "0045",
+  "quinta": null,
+  "signo": "Piscis",
+  "clave": "astro luna|2026-12-04"
+ },
+ {
   "sorteo": "Astro Sol",
   "fecha": "2026-12-04",
   "numero": "1203",
@@ -10134,6 +10142,30 @@
   "quinta": "6",
   "signo": null,
   "clave": "fantastica noche|2026-12-04"
+ },
+ {
+  "sorteo": "Lotería de Medellín",
+  "fecha": "2026-12-04",
+  "numero": "4684",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria de medellin|2026-12-04"
+ },
+ {
+  "sorteo": "Lotería de Risaralda",
+  "fecha": "2026-12-04",
+  "numero": "7550",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria de risaralda|2026-12-04"
+ },
+ {
+  "sorteo": "Lotería de Santander",
+  "fecha": "2026-12-04",
+  "numero": "7629",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria de santander|2026-12-04"
  },
  {
   "sorteo": "Motilon Noche",
