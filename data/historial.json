@@ -10486,5 +10486,69 @@
   "quinta": "8",
   "signo": null,
   "clave": "sinuano noche|2026-12-05"
+ },
+ {
+  "sorteo": "Antioqueñita 1",
+  "fecha": "2026-12-06",
+  "numero": "7162",
+  "quinta": "7",
+  "signo": null,
+  "clave": "antioquenita 1|2026-12-06"
+ },
+ {
+  "sorteo": "Caribeña Día",
+  "fecha": "2026-12-06",
+  "numero": "8997",
+  "quinta": "2",
+  "signo": null,
+  "clave": "caribena dia|2026-12-06"
+ },
+ {
+  "sorteo": "Chontico Día",
+  "fecha": "2026-12-06",
+  "numero": "7967",
+  "quinta": "5",
+  "signo": null,
+  "clave": "chontico dia|2026-12-06"
+ },
+ {
+  "sorteo": "Culona Día",
+  "fecha": "2026-12-06",
+  "numero": "8340",
+  "quinta": null,
+  "signo": null,
+  "clave": "culona dia|2026-12-06"
+ },
+ {
+  "sorteo": "Motilon Tarde",
+  "fecha": "2026-12-06",
+  "numero": "2243",
+  "quinta": "1",
+  "signo": null,
+  "clave": "motilon tarde|2026-12-06"
+ },
+ {
+  "sorteo": "Paisita Día",
+  "fecha": "2026-12-06",
+  "numero": "0143",
+  "quinta": "8",
+  "signo": null,
+  "clave": "paisita dia|2026-12-06"
+ },
+ {
+  "sorteo": "Pick 4 Día",
+  "fecha": "2026-12-06",
+  "numero": "8144",
+  "quinta": null,
+  "signo": null,
+  "clave": "pick 4 dia|2026-12-06"
+ },
+ {
+  "sorteo": "Sinuano Día",
+  "fecha": "2026-12-06",
+  "numero": "2073",
+  "quinta": "3",
+  "signo": null,
+  "clave": "sinuano dia|2026-12-06"
  }
 ]
