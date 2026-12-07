@@ -10624,6 +10624,14 @@
   "clave": "pick 4 dia|2026-12-06"
  },
  {
+  "sorteo": "Pick 4 Noche",
+  "fecha": "2026-12-06",
+  "numero": "1462",
+  "quinta": null,
+  "signo": null,
+  "clave": "pick 4 noche|2026-12-06"
+ },
+ {
   "sorteo": "Pijao de Oro",
   "fecha": "2026-12-06",
   "numero": "1686",
@@ -10654,5 +10662,29 @@
   "quinta": "8",
   "signo": null,
   "clave": "sinuano noche|2026-12-06"
+ },
+ {
+  "sorteo": "Antioqueñita 1",
+  "fecha": "2026-12-07",
+  "numero": "8548",
+  "quinta": "4",
+  "signo": null,
+  "clave": "antioquenita 1|2026-12-07"
+ },
+ {
+  "sorteo": "Cafeterito Tarde",
+  "fecha": "2026-12-07",
+  "numero": "2540",
+  "quinta": "5",
+  "signo": null,
+  "clave": "cafeterito tarde|2026-12-07"
+ },
+ {
+  "sorteo": "Dorado Mañana",
+  "fecha": "2026-12-07",
+  "numero": "0789",
+  "quinta": "4",
+  "signo": null,
+  "clave": "dorado manana|2026-12-07"
  }
 ]
