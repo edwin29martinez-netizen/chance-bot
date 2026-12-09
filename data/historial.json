@@ -10920,12 +10920,36 @@
   "clave": "antioquenita 2|2026-12-08"
  },
  {
+  "sorteo": "Astro Luna",
+  "fecha": "2026-12-08",
+  "numero": "0965",
+  "quinta": null,
+  "signo": "Geminis",
+  "clave": "astro luna|2026-12-08"
+ },
+ {
+  "sorteo": "Cafeterito Noche",
+  "fecha": "2026-12-08",
+  "numero": "7707",
+  "quinta": "1",
+  "signo": null,
+  "clave": "cafeterito noche|2026-12-08"
+ },
+ {
   "sorteo": "Caribeña Día",
   "fecha": "2026-12-08",
   "numero": "8148",
   "quinta": "3",
   "signo": null,
   "clave": "caribena dia|2026-12-08"
+ },
+ {
+  "sorteo": "Caribeña Noche",
+  "fecha": "2026-12-08",
+  "numero": "6060",
+  "quinta": "3",
+  "signo": null,
+  "clave": "caribena noche|2026-12-08"
  },
  {
   "sorteo": "Chontico Día",
@@ -10936,12 +10960,28 @@
   "clave": "chontico dia|2026-12-08"
  },
  {
+  "sorteo": "Chontico Noche",
+  "fecha": "2026-12-08",
+  "numero": "1969",
+  "quinta": "5",
+  "signo": null,
+  "clave": "chontico noche|2026-12-08"
+ },
+ {
   "sorteo": "Culona Día",
   "fecha": "2026-12-08",
   "numero": "0349",
   "quinta": null,
   "signo": null,
   "clave": "culona dia|2026-12-08"
+ },
+ {
+  "sorteo": "Culona Noche",
+  "fecha": "2026-12-08",
+  "numero": "0345",
+  "quinta": null,
+  "signo": null,
+  "clave": "culona noche|2026-12-08"
  },
  {
   "sorteo": "Dorado Mañana",
@@ -10952,12 +10992,36 @@
   "clave": "dorado manana|2026-12-08"
  },
  {
+  "sorteo": "Dorado Noche",
+  "fecha": "2026-12-08",
+  "numero": "1058",
+  "quinta": "6",
+  "signo": null,
+  "clave": "dorado noche|2026-12-08"
+ },
+ {
   "sorteo": "Dorado Tarde",
   "fecha": "2026-12-08",
   "numero": "0612",
   "quinta": "2",
   "signo": null,
   "clave": "dorado tarde|2026-12-08"
+ },
+ {
+  "sorteo": "Fantastica Noche",
+  "fecha": "2026-12-08",
+  "numero": "0874",
+  "quinta": "9",
+  "signo": null,
+  "clave": "fantastica noche|2026-12-08"
+ },
+ {
+  "sorteo": "Motilon Noche",
+  "fecha": "2026-12-08",
+  "numero": "2043",
+  "quinta": "6",
+  "signo": null,
+  "clave": "motilon noche|2026-12-08"
  },
  {
   "sorteo": "Motilon Tarde",
@@ -10984,11 +11048,43 @@
   "clave": "pick 4 dia|2026-12-08"
  },
  {
+  "sorteo": "Pick 4 Noche",
+  "fecha": "2026-12-08",
+  "numero": "2437",
+  "quinta": null,
+  "signo": null,
+  "clave": "pick 4 noche|2026-12-08"
+ },
+ {
+  "sorteo": "Pijao de Oro",
+  "fecha": "2026-12-08",
+  "numero": "0151",
+  "quinta": "7",
+  "signo": null,
+  "clave": "pijao de oro|2026-12-08"
+ },
+ {
+  "sorteo": "Saman",
+  "fecha": "2026-12-08",
+  "numero": "8774",
+  "quinta": "3",
+  "signo": null,
+  "clave": "saman|2026-12-08"
+ },
+ {
   "sorteo": "Sinuano Día",
   "fecha": "2026-12-08",
   "numero": "6011",
   "quinta": "3",
   "signo": null,
   "clave": "sinuano dia|2026-12-08"
+ },
+ {
+  "sorteo": "Sinuano Noche",
+  "fecha": "2026-12-08",
+  "numero": "1036",
+  "quinta": "8",
+  "signo": null,
+  "clave": "sinuano noche|2026-12-08"
  }
 ]
