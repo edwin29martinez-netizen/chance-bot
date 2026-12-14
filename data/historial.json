@@ -12054,5 +12054,181 @@
   "quinta": "4",
   "signo": null,
   "clave": "sinuano noche|2026-12-12"
+ },
+ {
+  "sorteo": "Antioqueñita 1",
+  "fecha": "2026-12-13",
+  "numero": "3887",
+  "quinta": "0",
+  "signo": null,
+  "clave": "antioquenita 1|2026-12-13"
+ },
+ {
+  "sorteo": "Antioqueñita 2",
+  "fecha": "2026-12-13",
+  "numero": "3727",
+  "quinta": "2",
+  "signo": null,
+  "clave": "antioquenita 2|2026-12-13"
+ },
+ {
+  "sorteo": "Astro Luna",
+  "fecha": "2026-12-13",
+  "numero": "4725",
+  "quinta": null,
+  "signo": "Sagitario",
+  "clave": "astro luna|2026-12-13"
+ },
+ {
+  "sorteo": "Cafeterito Noche",
+  "fecha": "2026-12-13",
+  "numero": "7594",
+  "quinta": "5",
+  "signo": null,
+  "clave": "cafeterito noche|2026-12-13"
+ },
+ {
+  "sorteo": "Caribeña Día",
+  "fecha": "2026-12-13",
+  "numero": "3913",
+  "quinta": "8",
+  "signo": null,
+  "clave": "caribena dia|2026-12-13"
+ },
+ {
+  "sorteo": "Caribeña Noche",
+  "fecha": "2026-12-13",
+  "numero": "4564",
+  "quinta": "4",
+  "signo": null,
+  "clave": "caribena noche|2026-12-13"
+ },
+ {
+  "sorteo": "Chontico Día",
+  "fecha": "2026-12-13",
+  "numero": "5303",
+  "quinta": "6",
+  "signo": null,
+  "clave": "chontico dia|2026-12-13"
+ },
+ {
+  "sorteo": "Chontico Noche",
+  "fecha": "2026-12-13",
+  "numero": "8156",
+  "quinta": "1",
+  "signo": null,
+  "clave": "chontico noche|2026-12-13"
+ },
+ {
+  "sorteo": "Culona Día",
+  "fecha": "2026-12-13",
+  "numero": "4796",
+  "quinta": null,
+  "signo": null,
+  "clave": "culona dia|2026-12-13"
+ },
+ {
+  "sorteo": "Culona Noche",
+  "fecha": "2026-12-13",
+  "numero": "4172",
+  "quinta": null,
+  "signo": null,
+  "clave": "culona noche|2026-12-13"
+ },
+ {
+  "sorteo": "Dorado Noche",
+  "fecha": "2026-12-13",
+  "numero": "5889",
+  "quinta": "2",
+  "signo": null,
+  "clave": "dorado noche|2026-12-13"
+ },
+ {
+  "sorteo": "Fantastica Noche",
+  "fecha": "2026-12-13",
+  "numero": "1673",
+  "quinta": "9",
+  "signo": null,
+  "clave": "fantastica noche|2026-12-13"
+ },
+ {
+  "sorteo": "Motilon Noche",
+  "fecha": "2026-12-13",
+  "numero": "1710",
+  "quinta": "4",
+  "signo": null,
+  "clave": "motilon noche|2026-12-13"
+ },
+ {
+  "sorteo": "Motilon Tarde",
+  "fecha": "2026-12-13",
+  "numero": "2470",
+  "quinta": "3",
+  "signo": null,
+  "clave": "motilon tarde|2026-12-13"
+ },
+ {
+  "sorteo": "Paisita Día",
+  "fecha": "2026-12-13",
+  "numero": "4831",
+  "quinta": "4",
+  "signo": null,
+  "clave": "paisita dia|2026-12-13"
+ },
+ {
+  "sorteo": "Paisita Noche",
+  "fecha": "2026-12-13",
+  "numero": "2292",
+  "quinta": null,
+  "signo": null,
+  "clave": "paisita noche|2026-12-13"
+ },
+ {
+  "sorteo": "Pick 4 Día",
+  "fecha": "2026-12-13",
+  "numero": "4148",
+  "quinta": null,
+  "signo": null,
+  "clave": "pick 4 dia|2026-12-13"
+ },
+ {
+  "sorteo": "Pick 4 Noche",
+  "fecha": "2026-12-13",
+  "numero": "3675",
+  "quinta": null,
+  "signo": null,
+  "clave": "pick 4 noche|2026-12-13"
+ },
+ {
+  "sorteo": "Pijao de Oro",
+  "fecha": "2026-12-13",
+  "numero": "4633",
+  "quinta": "6",
+  "signo": null,
+  "clave": "pijao de oro|2026-12-13"
+ },
+ {
+  "sorteo": "Saman",
+  "fecha": "2026-12-13",
+  "numero": "8624",
+  "quinta": "0",
+  "signo": null,
+  "clave": "saman|2026-12-13"
+ },
+ {
+  "sorteo": "Sinuano Día",
+  "fecha": "2026-12-13",
+  "numero": "6655",
+  "quinta": "2",
+  "signo": null,
+  "clave": "sinuano dia|2026-12-13"
+ },
+ {
+  "sorteo": "Sinuano Noche",
+  "fecha": "2026-12-13",
+  "numero": "0309",
+  "quinta": "9",
+  "signo": null,
+  "clave": "sinuano noche|2026-12-13"
  }
 ]
