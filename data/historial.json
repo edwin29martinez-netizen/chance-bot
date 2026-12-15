@@ -12462,5 +12462,29 @@
   "quinta": "6",
   "signo": null,
   "clave": "sinuano noche|2026-12-14"
+ },
+ {
+  "sorteo": "Antioqueñita 1",
+  "fecha": "2026-12-15",
+  "numero": "9905",
+  "quinta": "9",
+  "signo": null,
+  "clave": "antioquenita 1|2026-12-15"
+ },
+ {
+  "sorteo": "Cafeterito Tarde",
+  "fecha": "2026-12-15",
+  "numero": "2820",
+  "quinta": "0",
+  "signo": null,
+  "clave": "cafeterito tarde|2026-12-15"
+ },
+ {
+  "sorteo": "Dorado Mañana",
+  "fecha": "2026-12-15",
+  "numero": "3203",
+  "quinta": "4",
+  "signo": null,
+  "clave": "dorado manana|2026-12-15"
  }
 ]
