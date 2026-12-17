@@ -12712,6 +12712,14 @@
   "clave": "antioquenita 2|2026-12-16"
  },
  {
+  "sorteo": "Astro Luna",
+  "fecha": "2026-12-16",
+  "numero": "9931",
+  "quinta": null,
+  "signo": "Aries",
+  "clave": "astro luna|2026-12-16"
+ },
+ {
   "sorteo": "Astro Sol",
   "fecha": "2026-12-16",
   "numero": "6212",
@@ -12822,6 +12830,30 @@
   "quinta": null,
   "signo": null,
   "clave": "fantastica noche|2026-12-16"
+ },
+ {
+  "sorteo": "Loteria del Valle",
+  "fecha": "2026-12-16",
+  "numero": "0173",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria del valle|2026-12-16"
+ },
+ {
+  "sorteo": "Lotería de Manizales",
+  "fecha": "2026-12-16",
+  "numero": "7421",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria de manizales|2026-12-16"
+ },
+ {
+  "sorteo": "Lotería del Meta",
+  "fecha": "2026-12-16",
+  "numero": "3192",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria del meta|2026-12-16"
  },
  {
   "sorteo": "Motilon Noche",
