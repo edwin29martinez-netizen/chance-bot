@@ -12944,6 +12944,22 @@
   "clave": "antioquenita 1|2026-12-17"
  },
  {
+  "sorteo": "Antioqueñita 2",
+  "fecha": "2026-12-17",
+  "numero": "5184",
+  "quinta": "2",
+  "signo": null,
+  "clave": "antioquenita 2|2026-12-17"
+ },
+ {
+  "sorteo": "Astro Sol",
+  "fecha": "2026-12-17",
+  "numero": "5285",
+  "quinta": null,
+  "signo": "Geminis",
+  "clave": "astro sol|2026-12-17"
+ },
+ {
   "sorteo": "Cafeterito Tarde",
   "fecha": "2026-12-17",
   "numero": "0747",
@@ -12984,6 +13000,14 @@
   "clave": "dorado manana|2026-12-17"
  },
  {
+  "sorteo": "Dorado Tarde",
+  "fecha": "2026-12-17",
+  "numero": "1390",
+  "quinta": "2",
+  "signo": null,
+  "clave": "dorado tarde|2026-12-17"
+ },
+ {
   "sorteo": "Fantastica Día",
   "fecha": "2026-12-17",
   "numero": "6721",
@@ -12992,12 +13016,36 @@
   "clave": "fantastica dia|2026-12-17"
  },
  {
+  "sorteo": "Motilon Tarde",
+  "fecha": "2026-12-17",
+  "numero": "2173",
+  "quinta": "5",
+  "signo": null,
+  "clave": "motilon tarde|2026-12-17"
+ },
+ {
   "sorteo": "Paisita Día",
   "fecha": "2026-12-17",
   "numero": "1586",
   "quinta": "7",
   "signo": null,
   "clave": "paisita dia|2026-12-17"
+ },
+ {
+  "sorteo": "Paisita Noche",
+  "fecha": "2026-12-17",
+  "numero": "6111",
+  "quinta": null,
+  "signo": null,
+  "clave": "paisita noche|2026-12-17"
+ },
+ {
+  "sorteo": "Pick 4 Día",
+  "fecha": "2026-12-17",
+  "numero": "5826",
+  "quinta": null,
+  "signo": null,
+  "clave": "pick 4 dia|2026-12-17"
  },
  {
   "sorteo": "Pijao de Oro",
