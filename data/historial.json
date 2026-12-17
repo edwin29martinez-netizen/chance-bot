@@ -12712,6 +12712,22 @@
   "clave": "antioquenita 2|2026-12-16"
  },
  {
+  "sorteo": "Astro Sol",
+  "fecha": "2026-12-16",
+  "numero": "6212",
+  "quinta": null,
+  "signo": "Geminis",
+  "clave": "astro sol|2026-12-16"
+ },
+ {
+  "sorteo": "Cafeterito Noche",
+  "fecha": "2026-12-16",
+  "numero": "1897",
+  "quinta": "5",
+  "signo": null,
+  "clave": "cafeterito noche|2026-12-16"
+ },
+ {
   "sorteo": "Cafeterito Tarde",
   "fecha": "2026-12-16",
   "numero": "7929",
@@ -12736,12 +12752,28 @@
   "clave": "chontico dia|2026-12-16"
  },
  {
+  "sorteo": "Chontico Noche",
+  "fecha": "2026-12-16",
+  "numero": "1599",
+  "quinta": "1",
+  "signo": null,
+  "clave": "chontico noche|2026-12-16"
+ },
+ {
   "sorteo": "Culona Día",
   "fecha": "2026-12-16",
   "numero": "5514",
   "quinta": null,
   "signo": null,
   "clave": "culona dia|2026-12-16"
+ },
+ {
+  "sorteo": "Culona Noche",
+  "fecha": "2026-12-16",
+  "numero": "5481",
+  "quinta": null,
+  "signo": null,
+  "clave": "culona noche|2026-12-16"
  },
  {
   "sorteo": "Dorado Mañana",
@@ -12768,6 +12800,22 @@
   "clave": "fantastica dia|2026-12-16"
  },
  {
+  "sorteo": "Fantastica Noche",
+  "fecha": "2026-12-16",
+  "numero": "6695",
+  "quinta": null,
+  "signo": null,
+  "clave": "fantastica noche|2026-12-16"
+ },
+ {
+  "sorteo": "Motilon Noche",
+  "fecha": "2026-12-16",
+  "numero": "6328",
+  "quinta": "6",
+  "signo": null,
+  "clave": "motilon noche|2026-12-16"
+ },
+ {
   "sorteo": "Motilon Tarde",
   "fecha": "2026-12-16",
   "numero": "6038",
@@ -12782,6 +12830,14 @@
   "quinta": "6",
   "signo": null,
   "clave": "paisita dia|2026-12-16"
+ },
+ {
+  "sorteo": "Paisita Noche",
+  "fecha": "2026-12-16",
+  "numero": "9888",
+  "quinta": null,
+  "signo": null,
+  "clave": "paisita noche|2026-12-16"
  },
  {
   "sorteo": "Pick 4 Día",
