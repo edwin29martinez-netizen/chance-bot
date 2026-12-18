@@ -12952,6 +12952,14 @@
   "clave": "antioquenita 2|2026-12-17"
  },
  {
+  "sorteo": "Astro Luna",
+  "fecha": "2026-12-17",
+  "numero": "9402",
+  "quinta": null,
+  "signo": "Libra",
+  "clave": "astro luna|2026-12-17"
+ },
+ {
   "sorteo": "Astro Sol",
   "fecha": "2026-12-17",
   "numero": "5285",
@@ -12982,6 +12990,14 @@
   "quinta": "4",
   "signo": null,
   "clave": "caribena dia|2026-12-17"
+ },
+ {
+  "sorteo": "Caribeña Noche",
+  "fecha": "2026-12-17",
+  "numero": "7912",
+  "quinta": "7",
+  "signo": null,
+  "clave": "caribena noche|2026-12-17"
  },
  {
   "sorteo": "Chontico Día",
@@ -13024,6 +13040,14 @@
   "clave": "dorado manana|2026-12-17"
  },
  {
+  "sorteo": "Dorado Noche",
+  "fecha": "2026-12-17",
+  "numero": "1616",
+  "quinta": "2",
+  "signo": null,
+  "clave": "dorado noche|2026-12-17"
+ },
+ {
   "sorteo": "Dorado Tarde",
   "fecha": "2026-12-17",
   "numero": "1390",
@@ -13046,6 +13070,22 @@
   "quinta": "4",
   "signo": null,
   "clave": "fantastica noche|2026-12-17"
+ },
+ {
+  "sorteo": "Lotería de Bogotá",
+  "fecha": "2026-12-17",
+  "numero": "0467",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria de bogota|2026-12-17"
+ },
+ {
+  "sorteo": "Lotería del Quindío",
+  "fecha": "2026-12-17",
+  "numero": "9795",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria del quindio|2026-12-17"
  },
  {
   "sorteo": "Motilon Noche",
@@ -13088,6 +13128,14 @@
   "clave": "pick 4 dia|2026-12-17"
  },
  {
+  "sorteo": "Pick 4 Noche",
+  "fecha": "2026-12-17",
+  "numero": "3355",
+  "quinta": null,
+  "signo": null,
+  "clave": "pick 4 noche|2026-12-17"
+ },
+ {
   "sorteo": "Pijao de Oro",
   "fecha": "2026-12-17",
   "numero": "3505",
@@ -13110,5 +13158,21 @@
   "quinta": "5",
   "signo": null,
   "clave": "sinuano dia|2026-12-17"
+ },
+ {
+  "sorteo": "Sinuano Noche",
+  "fecha": "2026-12-17",
+  "numero": "1070",
+  "quinta": null,
+  "signo": null,
+  "clave": "sinuano noche|2026-12-17"
+ },
+ {
+  "sorteo": "Super Chontico Noche",
+  "fecha": "2026-12-17",
+  "numero": "8543",
+  "quinta": "1",
+  "signo": null,
+  "clave": "super chontico noche|2026-12-17"
  }
 ]
