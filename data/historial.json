@@ -13174,5 +13174,101 @@
   "quinta": "1",
   "signo": null,
   "clave": "super chontico noche|2026-12-17"
+ },
+ {
+  "sorteo": "Antioqueñita 1",
+  "fecha": "2026-12-18",
+  "numero": "9931",
+  "quinta": "9",
+  "signo": null,
+  "clave": "antioquenita 1|2026-12-18"
+ },
+ {
+  "sorteo": "Cafeterito Tarde",
+  "fecha": "2026-12-18",
+  "numero": "4987",
+  "quinta": "5",
+  "signo": null,
+  "clave": "cafeterito tarde|2026-12-18"
+ },
+ {
+  "sorteo": "Caribeña Día",
+  "fecha": "2026-12-18",
+  "numero": "1345",
+  "quinta": "1",
+  "signo": null,
+  "clave": "caribena dia|2026-12-18"
+ },
+ {
+  "sorteo": "Chontico Día",
+  "fecha": "2026-12-18",
+  "numero": "5719",
+  "quinta": "4",
+  "signo": null,
+  "clave": "chontico dia|2026-12-18"
+ },
+ {
+  "sorteo": "Culona Día",
+  "fecha": "2026-12-18",
+  "numero": "2144",
+  "quinta": null,
+  "signo": null,
+  "clave": "culona dia|2026-12-18"
+ },
+ {
+  "sorteo": "Dorado Mañana",
+  "fecha": "2026-12-18",
+  "numero": "9882",
+  "quinta": "4",
+  "signo": null,
+  "clave": "dorado manana|2026-12-18"
+ },
+ {
+  "sorteo": "Fantastica Día",
+  "fecha": "2026-12-18",
+  "numero": "1638",
+  "quinta": "8",
+  "signo": null,
+  "clave": "fantastica dia|2026-12-18"
+ },
+ {
+  "sorteo": "Paisita Día",
+  "fecha": "2026-12-18",
+  "numero": "0175",
+  "quinta": "7",
+  "signo": null,
+  "clave": "paisita dia|2026-12-18"
+ },
+ {
+  "sorteo": "Pick 4 Día",
+  "fecha": "2026-12-18",
+  "numero": "2534",
+  "quinta": null,
+  "signo": null,
+  "clave": "pick 4 dia|2026-12-18"
+ },
+ {
+  "sorteo": "Pijao de Oro",
+  "fecha": "2026-12-18",
+  "numero": "0517",
+  "quinta": "4",
+  "signo": null,
+  "clave": "pijao de oro|2026-12-18"
+ },
+ {
+  "sorteo": "Saman",
+  "fecha": "2026-12-18",
+  "numero": "4144",
+  "quinta": null,
+  "signo": null,
+  "clave": "saman|2026-12-18"
+ },
+ {
+  "sorteo": "Sinuano Día",
+  "fecha": "2026-12-18",
+  "numero": "4819",
+  "quinta": null,
+  "signo": null,
+  "clave": "sinuano dia|2026-12-18"
  }
 ]
