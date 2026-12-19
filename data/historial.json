@@ -13424,12 +13424,36 @@
   "clave": "antioquenita 1|2026-12-19"
  },
  {
+  "sorteo": "Antioqueñita 2",
+  "fecha": "2026-12-19",
+  "numero": "5158",
+  "quinta": "3",
+  "signo": null,
+  "clave": "antioquenita 2|2026-12-19"
+ },
+ {
+  "sorteo": "Astro Sol",
+  "fecha": "2026-12-19",
+  "numero": "9399",
+  "quinta": null,
+  "signo": "Virgo",
+  "clave": "astro sol|2026-12-19"
+ },
+ {
   "sorteo": "Cafeterito Tarde",
   "fecha": "2026-12-19",
   "numero": "5657",
   "quinta": "2",
   "signo": null,
   "clave": "cafeterito tarde|2026-12-19"
+ },
+ {
+  "sorteo": "Caribeña Día",
+  "fecha": "2026-12-19",
+  "numero": "0273",
+  "quinta": "1",
+  "signo": null,
+  "clave": "caribena dia|2026-12-19"
  },
  {
   "sorteo": "Chontico Día",
@@ -13440,12 +13464,28 @@
   "clave": "chontico dia|2026-12-19"
  },
  {
+  "sorteo": "Culona Día",
+  "fecha": "2026-12-19",
+  "numero": "8894",
+  "quinta": null,
+  "signo": null,
+  "clave": "culona dia|2026-12-19"
+ },
+ {
   "sorteo": "Dorado Mañana",
   "fecha": "2026-12-19",
   "numero": "0288",
   "quinta": "0",
   "signo": null,
   "clave": "dorado manana|2026-12-19"
+ },
+ {
+  "sorteo": "Dorado Tarde",
+  "fecha": "2026-12-19",
+  "numero": "9719",
+  "quinta": "3",
+  "signo": null,
+  "clave": "dorado tarde|2026-12-19"
  },
  {
   "sorteo": "Fantastica Día",
@@ -13456,6 +13496,14 @@
   "clave": "fantastica dia|2026-12-19"
  },
  {
+  "sorteo": "Motilon Tarde",
+  "fecha": "2026-12-19",
+  "numero": "5852",
+  "quinta": "8",
+  "signo": null,
+  "clave": "motilon tarde|2026-12-19"
+ },
+ {
   "sorteo": "Paisita Día",
   "fecha": "2026-12-19",
   "numero": "2671",
@@ -13464,11 +13512,27 @@
   "clave": "paisita dia|2026-12-19"
  },
  {
+  "sorteo": "Pick 4 Día",
+  "fecha": "2026-12-19",
+  "numero": "4913",
+  "quinta": null,
+  "signo": null,
+  "clave": "pick 4 dia|2026-12-19"
+ },
+ {
   "sorteo": "Saman",
   "fecha": "2026-12-19",
   "numero": "1006",
   "quinta": null,
   "signo": null,
   "clave": "saman|2026-12-19"
+ },
+ {
+  "sorteo": "Sinuano Día",
+  "fecha": "2026-12-19",
+  "numero": "3851",
+  "quinta": null,
+  "signo": null,
+  "clave": "sinuano dia|2026-12-19"
  }
 ]
