@@ -13414,5 +13414,61 @@
   "quinta": "7",
   "signo": null,
   "clave": "sinuano noche|2026-12-18"
+ },
+ {
+  "sorteo": "Antioqueñita 1",
+  "fecha": "2026-12-19",
+  "numero": "7806",
+  "quinta": "5",
+  "signo": null,
+  "clave": "antioquenita 1|2026-12-19"
+ },
+ {
+  "sorteo": "Cafeterito Tarde",
+  "fecha": "2026-12-19",
+  "numero": "5657",
+  "quinta": "2",
+  "signo": null,
+  "clave": "cafeterito tarde|2026-12-19"
+ },
+ {
+  "sorteo": "Chontico Día",
+  "fecha": "2026-12-19",
+  "numero": "5932",
+  "quinta": "8",
+  "signo": null,
+  "clave": "chontico dia|2026-12-19"
+ },
+ {
+  "sorteo": "Dorado Mañana",
+  "fecha": "2026-12-19",
+  "numero": "0288",
+  "quinta": "0",
+  "signo": null,
+  "clave": "dorado manana|2026-12-19"
+ },
+ {
+  "sorteo": "Fantastica Día",
+  "fecha": "2026-12-19",
+  "numero": "7087",
+  "quinta": "6",
+  "signo": null,
+  "clave": "fantastica dia|2026-12-19"
+ },
+ {
+  "sorteo": "Paisita Día",
+  "fecha": "2026-12-19",
+  "numero": "2671",
+  "quinta": "3",
+  "signo": null,
+  "clave": "paisita dia|2026-12-19"
+ },
+ {
+  "sorteo": "Saman",
+  "fecha": "2026-12-19",
+  "numero": "1006",
+  "quinta": null,
+  "signo": null,
+  "clave": "saman|2026-12-19"
  }
 ]
