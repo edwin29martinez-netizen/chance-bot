@@ -13192,6 +13192,14 @@
   "clave": "antioquenita 2|2026-12-18"
  },
  {
+  "sorteo": "Astro Luna",
+  "fecha": "2026-12-18",
+  "numero": "5387",
+  "quinta": null,
+  "signo": "Acuario",
+  "clave": "astro luna|2026-12-18"
+ },
+ {
   "sorteo": "Astro Sol",
   "fecha": "2026-12-18",
   "numero": "9914",
@@ -13222,6 +13230,14 @@
   "quinta": "1",
   "signo": null,
   "clave": "caribena dia|2026-12-18"
+ },
+ {
+  "sorteo": "Caribeña Noche",
+  "fecha": "2026-12-18",
+  "numero": "8217",
+  "quinta": "9",
+  "signo": null,
+  "clave": "caribena noche|2026-12-18"
  },
  {
   "sorteo": "Chontico Día",
@@ -13264,6 +13280,14 @@
   "clave": "dorado manana|2026-12-18"
  },
  {
+  "sorteo": "Dorado Noche",
+  "fecha": "2026-12-18",
+  "numero": "1757",
+  "quinta": "8",
+  "signo": null,
+  "clave": "dorado noche|2026-12-18"
+ },
+ {
   "sorteo": "Dorado Tarde",
   "fecha": "2026-12-18",
   "numero": "6151",
@@ -13286,6 +13310,30 @@
   "quinta": "8",
   "signo": null,
   "clave": "fantastica noche|2026-12-18"
+ },
+ {
+  "sorteo": "Lotería de Medellín",
+  "fecha": "2026-12-18",
+  "numero": "2116",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria de medellin|2026-12-18"
+ },
+ {
+  "sorteo": "Lotería de Risaralda",
+  "fecha": "2026-12-18",
+  "numero": "0790",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria de risaralda|2026-12-18"
+ },
+ {
+  "sorteo": "Lotería de Santander",
+  "fecha": "2026-12-18",
+  "numero": "0204",
+  "quinta": null,
+  "signo": null,
+  "clave": "loteria de santander|2026-12-18"
  },
  {
   "sorteo": "Motilon Noche",
@@ -13358,5 +13406,13 @@
   "quinta": null,
   "signo": null,
   "clave": "sinuano dia|2026-12-18"
+ },
+ {
+  "sorteo": "Sinuano Noche",
+  "fecha": "2026-12-18",
+  "numero": "4114",
+  "quinta": "7",
+  "signo": null,
+  "clave": "sinuano noche|2026-12-18"
  }
 ]
