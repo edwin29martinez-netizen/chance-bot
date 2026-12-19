@@ -13224,12 +13224,28 @@
   "clave": "chontico dia|2026-12-18"
  },
  {
+  "sorteo": "Chontico Noche",
+  "fecha": "2026-12-18",
+  "numero": "0313",
+  "quinta": "0",
+  "signo": null,
+  "clave": "chontico noche|2026-12-18"
+ },
+ {
   "sorteo": "Culona Día",
   "fecha": "2026-12-18",
   "numero": "2144",
   "quinta": null,
   "signo": null,
   "clave": "culona dia|2026-12-18"
+ },
+ {
+  "sorteo": "Culona Noche",
+  "fecha": "2026-12-18",
+  "numero": "6745",
+  "quinta": null,
+  "signo": null,
+  "clave": "culona noche|2026-12-18"
  },
  {
   "sorteo": "Dorado Mañana",
@@ -13254,6 +13270,22 @@
   "quinta": "8",
   "signo": null,
   "clave": "fantastica dia|2026-12-18"
+ },
+ {
+  "sorteo": "Fantastica Noche",
+  "fecha": "2026-12-18",
+  "numero": "7037",
+  "quinta": "8",
+  "signo": null,
+  "clave": "fantastica noche|2026-12-18"
+ },
+ {
+  "sorteo": "Motilon Noche",
+  "fecha": "2026-12-18",
+  "numero": "0765",
+  "quinta": null,
+  "signo": null,
+  "clave": "motilon noche|2026-12-18"
  },
  {
   "sorteo": "Motilon Tarde",
