@@ -13200,6 +13200,14 @@
   "clave": "astro sol|2026-12-18"
  },
  {
+  "sorteo": "Cafeterito Noche",
+  "fecha": "2026-12-18",
+  "numero": "5127",
+  "quinta": "8",
+  "signo": null,
+  "clave": "cafeterito noche|2026-12-18"
+ },
+ {
   "sorteo": "Cafeterito Tarde",
   "fecha": "2026-12-18",
   "numero": "4987",
@@ -13318,6 +13326,14 @@
   "quinta": null,
   "signo": null,
   "clave": "pick 4 dia|2026-12-18"
+ },
+ {
+  "sorteo": "Pick 4 Noche",
+  "fecha": "2026-12-18",
+  "numero": "0909",
+  "quinta": null,
+  "signo": null,
+  "clave": "pick 4 noche|2026-12-18"
  },
  {
   "sorteo": "Pijao de Oro",
