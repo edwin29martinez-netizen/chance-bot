@@ -13200,6 +13200,14 @@
   "clave": "astro luna|2026-12-18"
  },
  {
+  "sorteo": "Astro Luna Últimos Sorteos",
+  "fecha": "2026-12-18",
+  "numero": "5387",
+  "quinta": null,
+  "signo": "Acuario",
+  "clave": "astro luna ultimos sorteos|2026-12-18"
+ },
+ {
   "sorteo": "Astro Sol",
   "fecha": "2026-12-18",
   "numero": "9914",
@@ -13238,6 +13246,14 @@
   "quinta": "9",
   "signo": null,
   "clave": "caribena noche|2026-12-18"
+ },
+ {
+  "sorteo": "Caribeña Noche Últimos Sorteos",
+  "fecha": "2026-12-18",
+  "numero": "8217",
+  "quinta": "9",
+  "signo": null,
+  "clave": "caribena noche ultimos sorteos|2026-12-18"
  },
  {
   "sorteo": "Chontico Día",
@@ -13384,6 +13400,14 @@
   "clave": "pick 4 noche|2026-12-18"
  },
  {
+  "sorteo": "Pick 4 Noche Últimos Sorteos",
+  "fecha": "2026-12-18",
+  "numero": "0909",
+  "quinta": null,
+  "signo": null,
+  "clave": "pick 4 noche ultimos sorteos|2026-12-18"
+ },
+ {
   "sorteo": "Pijao de Oro",
   "fecha": "2026-12-18",
   "numero": "0517",
@@ -13414,6 +13438,14 @@
   "quinta": "7",
   "signo": null,
   "clave": "sinuano noche|2026-12-18"
+ },
+ {
+  "sorteo": "Sinuano Noche Últimos Sorteos",
+  "fecha": "2026-12-18",
+  "numero": "4114",
+  "quinta": "7",
+  "signo": null,
+  "clave": "sinuano noche ultimos sorteos|2026-12-18"
  },
  {
   "sorteo": "Antioqueñita 1",
