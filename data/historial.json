@@ -13464,6 +13464,14 @@
   "clave": "antioquenita 2|2026-12-19"
  },
  {
+  "sorteo": "Astro Luna Últimos Sorteos",
+  "fecha": "2026-12-19",
+  "numero": "5379",
+  "quinta": null,
+  "signo": "Aries",
+  "clave": "astro luna ultimos sorteos|2026-12-19"
+ },
+ {
   "sorteo": "Astro Sol",
   "fecha": "2026-12-19",
   "numero": "9399",
@@ -13486,6 +13494,14 @@
   "quinta": "1",
   "signo": null,
   "clave": "caribena dia|2026-12-19"
+ },
+ {
+  "sorteo": "Caribeña Noche Últimos Sorteos",
+  "fecha": "2026-12-19",
+  "numero": "8539",
+  "quinta": "2",
+  "signo": null,
+  "clave": "caribena noche ultimos sorteos|2026-12-19"
  },
  {
   "sorteo": "Chontico Día",
@@ -13560,6 +13576,14 @@
   "clave": "pick 4 dia|2026-12-19"
  },
  {
+  "sorteo": "Pick 4 Noche Últimos Sorteos",
+  "fecha": "2026-12-19",
+  "numero": "4731",
+  "quinta": null,
+  "signo": null,
+  "clave": "pick 4 noche ultimos sorteos|2026-12-19"
+ },
+ {
   "sorteo": "Saman",
   "fecha": "2026-12-19",
   "numero": "1006",
@@ -13574,5 +13598,13 @@
   "quinta": null,
   "signo": null,
   "clave": "sinuano dia|2026-12-19"
+ },
+ {
+  "sorteo": "Sinuano Noche Últimos Sorteos",
+  "fecha": "2026-12-19",
+  "numero": "2442",
+  "quinta": "7",
+  "signo": null,
+  "clave": "sinuano noche ultimos sorteos|2026-12-19"
  }
 ]
