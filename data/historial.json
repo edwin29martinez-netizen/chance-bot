@@ -13614,5 +13614,21 @@
   "quinta": null,
   "signo": "Piscis",
   "clave": "astro luna ultimos sorteos|2026-12-20"
+ },
+ {
+  "sorteo": "Caribeña Noche Últimos Sorteos",
+  "fecha": "2026-12-20",
+  "numero": "7893",
+  "quinta": "5",
+  "signo": null,
+  "clave": "caribena noche ultimos sorteos|2026-12-20"
+ },
+ {
+  "sorteo": "Sinuano Noche Últimos Sorteos",
+  "fecha": "2026-12-20",
+  "numero": "1849",
+  "quinta": "4",
+  "signo": null,
+  "clave": "sinuano noche ultimos sorteos|2026-12-20"
  }
 ]
