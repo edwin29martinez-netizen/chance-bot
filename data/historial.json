@@ -13662,5 +13662,29 @@
   "quinta": "9",
   "signo": null,
   "clave": "sinuano noche ultimos sorteos|2026-12-21"
+ },
+ {
+  "sorteo": "Caribeña Noche Últimos Sorteos",
+  "fecha": "2026-12-22",
+  "numero": "5214",
+  "quinta": "6",
+  "signo": null,
+  "clave": "caribena noche ultimos sorteos|2026-12-22"
+ },
+ {
+  "sorteo": "Pick 4 Noche Últimos Sorteos",
+  "fecha": "2026-12-22",
+  "numero": "3333",
+  "quinta": null,
+  "signo": null,
+  "clave": "pick 4 noche ultimos sorteos|2026-12-22"
+ },
+ {
+  "sorteo": "Sinuano Noche Últimos Sorteos",
+  "fecha": "2026-12-22",
+  "numero": "3986",
+  "quinta": "2",
+  "signo": null,
+  "clave": "sinuano noche ultimos sorteos|2026-12-22"
  }
 ]
