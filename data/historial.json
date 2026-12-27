@@ -13790,5 +13790,37 @@
   "quinta": "7",
   "signo": null,
   "clave": "sinuano noche ultimos sorteos|2026-12-25"
+ },
+ {
+  "sorteo": "Astro Luna Últimos Sorteos",
+  "fecha": "2026-12-26",
+  "numero": "2676",
+  "quinta": null,
+  "signo": "Libra",
+  "clave": "astro luna ultimos sorteos|2026-12-26"
+ },
+ {
+  "sorteo": "Caribeña Noche Últimos Sorteos",
+  "fecha": "2026-12-26",
+  "numero": "9134",
+  "quinta": null,
+  "signo": null,
+  "clave": "caribena noche ultimos sorteos|2026-12-26"
+ },
+ {
+  "sorteo": "Pick 4 Noche Últimos Sorteos",
+  "fecha": "2026-12-26",
+  "numero": "1237",
+  "quinta": null,
+  "signo": null,
+  "clave": "pick 4 noche ultimos sorteos|2026-12-26"
+ },
+ {
+  "sorteo": "Sinuano Noche Últimos Sorteos",
+  "fecha": "2026-12-26",
+  "numero": "1282",
+  "quinta": "2",
+  "signo": null,
+  "clave": "sinuano noche ultimos sorteos|2026-12-26"
  }
 ]
